@@ -1,6 +1,6 @@
 <template>
   <div
-    class="fixed right-0 top-0 flex w-full items-center justify-between bg-red-500 p-8 px-20"
+    class="fixed top-0 right-0 z-10 flex w-full items-center justify-between bg-red-500 p-8 px-20"
   >
     <h1 class="text-3xl font-bold">Steven Foods</h1>
     <ul class="flex gap-10 font-semibold">

@@ -4,5 +4,7 @@ import Navbar from "../component/Navbar.vue";
 
 <template>
   <Navbar />
-  <slot />
+  <div class="px-80 pt-35">
+    <slot />
+  </div>
 </template>
